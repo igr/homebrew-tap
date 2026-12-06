@@ -1,6 +1,6 @@
 cask "rad" do
-  version "14"
-  sha256 "a1efbc659a3677d336b500989c66334277bf3ff9e361a5b9f9857c4ca6973e03"
+  version "15"
+  sha256 "6ceb1da3c546d1f1ebc7fc253a5a4e1aae65b70440acf79ad0412ab2dfb98554"
 
   url "https://github.com/igr/rad/releases/download/v#{version}/RAD-#{version}.zip"
   name "RAD"
